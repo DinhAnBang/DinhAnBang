@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" fill="none">
+  <defs>
+    <linearGradient id="trackGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0" />
+      <stop offset="20%" stop-color="#164e63" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="80%" stop-color="#4338ca" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#164e63" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#4338ca" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#4338ca" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="beamGlow" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#164e63" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#4338ca" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="nodeGrad" x1="595" y1="7" x2="605" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#4338ca" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .beam {
+      animation: sweep 4.5s ease-in-out infinite;
+    }
+    .node {
+      animation: pulse 3s ease-in-out infinite;
+    }
+    .dot {
+      animation: dotPulse 3s ease-in-out infinite;
+    }
+    @keyframes sweep {
+      0% {
+        transform: translateX(0px);
+        opacity: 0.4;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateX(1460px);
+        opacity: 0.4;
+      }
+    }
+    @keyframes pulse {
+      0%, 100% {
+        opacity: 0.65;
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+    @keyframes dotPulse {
+      0%, 100% {
+        opacity: 0.35;
+      }
+      50% {
+        opacity: 0.9;
+      }
+    }
+  </style>
+
+  <!-- Base hairline track -->
+  <rect x="0" y="11.5" width="1200" height="1" rx="0.5" fill="url(#trackGrad)" />
+
+  <!-- Sweeping gradient pulse beam -->
+  <rect class="beam" x="-260" y="9" width="260" height="6" rx="3" fill="url(#beamGlow)" />
+  <rect class="beam" x="-260" y="11" width="260" height="2" rx="1" fill="url(#beamGrad)" />
+
+  <!-- Center accent node -->
+  <circle class="dot" cx="584" cy="12" r="1.5" fill="#38BDF8" />
+  <path class="node" d="M600 7 L605 12 L600 17 L595 12 Z" fill="url(#nodeGrad)" />
+  <circle class="dot" cx="616" cy="12" r="1.5" fill="#4338ca" />
+</svg>

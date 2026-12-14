@@ -10,6 +10,16 @@
   <a href="https://github.com/DinhAnBang?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Explore%20my%20repositories-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=DinhAnBang&amp;label=Profile+Views&amp;color=164e63&amp;style=flat-square" />
+  <a href="https://github.com/DinhAnBang?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/DinhAnBang?label=Followers&amp;style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=161b22&amp;color=164e63" /></a>
+  <a href="mailto:dinhanbang282006@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=flat-square&amp;logo=gmail&amp;logoColor=EA4335" /></a>
+</p>
+
+<p align="center">
+  <img width="100%" src="assets/divider.svg" alt="" />
+</p>
+
 ## About me
 
 I am an aspiring AI Engineer interested in computer vision, deep learning and applied AI research. My goal is to build AI systems that solve practical problems, from data preparation and model training to evaluation and deployment.
@@ -17,6 +27,10 @@ I am an aspiring AI Engineer interested in computer vision, deep learning and ap
 Exploring object detection, image processing and neural networks.
 Interested in reproducible experiments and practical AI applications.
 Working toward end-to-end machine learning engineering skills.
+
+<p align="center">
+  <img width="100%" src="assets/divider.svg" alt="" />
+</p>
 
 ## Technologies I work with and explore
 
@@ -40,7 +54,19 @@ Working toward end-to-end machine learning engineering skills.
 | **Deployment & MLOps** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-005A9C?style=for-the-badge&logo=onnx&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
 | **Tools & CI/CD** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) |
 
+<p align="center">
+  <img width="100%" src="assets/divider.svg" alt="" />
+</p>
+
 ## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DinhAnBang/DinhAnBang/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DinhAnBang/DinhAnBang/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/DinhAnBang/DinhAnBang/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=DinhAnBang&amp;theme=github-dark-blue&amp;hide_border=true" />
