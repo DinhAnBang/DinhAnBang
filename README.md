@@ -20,38 +20,25 @@ I am an aspiring AI Engineer interested in computer vision, deep learning and ap
 
 ## Technologies I work with and explore
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Core AI technologies
 
-## Selected projects
-
-| Project | Focus |
+| Domain | Focus |
 | :--- | :--- |
-| [YOLO experiments](https://github.com/DinhAnBang/Yolo_test) | Learning and experimenting with YOLO object detection |
-| OpenCV exercises | Exploring computer vision and image processing fundamentals |
-| Model training experiments | Practicing model training workflows |
+| **Computer vision** | Object detection, image processing, segmentation, OCR, object tracking |
+| **Deep learning** | CNNs, sequence models, Transformers, graph neural networks |
+| **Machine learning** | Classical ML, feature engineering, model evaluation, reproducible experiments |
+| **Generative AI** | Large language models (LLMs), embeddings, retrieval-augmented generation (RAG) |
 
-[View all repositories](https://github.com/DinhAnBang?tab=repositories)
+### Technical stack
 
-## Research interests
-
-- Graph neural networks and temporal modeling
-- AI for IoT security and intrusion detection
-- Computer vision for real-world applications
-- Model evaluation and reproducible machine learning experiments
-
-## Learning roadmap
-
-| Area | Focus |
+| Category | Technologies |
 | :--- | :--- |
-| Foundations | Python, NumPy, Pandas, mathematics for AI |
-| Machine learning | Scikit-learn, model evaluation, feature engineering |
-| Deep learning | PyTorch, CNNs, sequence models, Transformers |
-| Computer vision | Object detection, segmentation, OCR, tracking |
-| AI deployment | FastAPI, Docker, ONNX, MLflow, CI/CD |
-| Generative AI | LLMs, embeddings, RAG |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
+| **AI & ML frameworks** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) |
+| **Computer vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white) |
+| **Data & scientific computing** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) |
+| **Deployment & MLOps** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-005A9C?style=for-the-badge&logo=onnx&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
+| **Tools & CI/CD** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) |
 
 ## GitHub activity
 
