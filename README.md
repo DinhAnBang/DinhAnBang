@@ -14,9 +14,9 @@
 
 I am an aspiring AI Engineer interested in computer vision, deep learning and applied AI research. My goal is to build AI systems that solve practical problems, from data preparation and model training to evaluation and deployment.
 
-- Exploring object detection, image processing and neural networks.
-- Interested in reproducible experiments and practical AI applications.
-- Working toward end-to-end machine learning engineering skills.
+Exploring object detection, image processing and neural networks.
+Interested in reproducible experiments and practical AI applications.
+Working toward end-to-end machine learning engineering skills.
 
 ## Technologies I work with and explore
 
